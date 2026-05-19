@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simulado - Requisitos de Software</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Simulado: Requisitos de Software</h1>
+      <p class="subtitle">Capítulos 6, 7, 8 e 9</p>
+    </header>
+
+    <!-- Tela inicial -->
+    <section id="start-screen" class="screen active">
+      <div class="card">
+        <h2>Como funciona</h2>
+        <ul>
+          <li>40 questões selecionadas aleatoriamente do banco</li>
+          <li>Questões de múltipla escolha (pode ter mais de uma correta) e de associação</li>
+          <li>Correção com nota proporcional (igual ao Aprender3)</li>
+          <li>Ao final, todas as questões aparecem corrigidas</li>
+        </ul>
+        <button id="start-btn" class="primary-btn">Iniciar Simulado</button>
+      </div>
+    </section>
+
+    <!-- Tela do simulado -->
+    <section id="quiz-screen" class="screen">
+      <div class="quiz-header">
+        <span id="progress-info">Questão 1 de 40</span>
+        <div class="progress-bar"><div id="progress-fill"></div></div>
+      </div>
+      <div id="quiz-container"></div>
+      <div class="quiz-footer">
+        <button id="finish-btn" class="primary-btn">Finalizar e Corrigir</button>
+      </div>
+    </section>
+
+    <!-- Tela de resultados -->
+    <section id="result-screen" class="screen">
+      <div class="card result-summary">
+        <h2>Resultado</h2>
+        <div class="grade-display">
+          <div class="grade-big"><span id="final-grade">0,00</span><span class="grade-max">/10</span></div>
+          <div class="grade-detail"><span id="points-detail">0,00 / 40,00 pontos</span></div>
+        </div>
+        <button id="restart-btn" class="primary-btn">Novo Simulado</button>
+      </div>
+      <div id="review-container"></div>
+    </section>
+  </div>
+
+  <script src="questions.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
