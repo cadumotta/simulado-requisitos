@@ -80,6 +80,40 @@ header h1 {
   cursor: not-allowed;
 }
 
+.unit-buttons {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.unit-btn {
+  background: white;
+  border: 2px solid #2c7be5;
+  color: #2c7be5;
+  padding: 18px 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  text-align: left;
+  font-family: inherit;
+  transition: all 0.15s;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.unit-btn:hover {
+  background: #2c7be5;
+  color: white;
+}
+
+.unit-btn strong { font-size: 1.05rem; }
+.unit-btn span { font-size: 0.85rem; opacity: 0.85; }
+
+@media (max-width: 480px) {
+  .unit-buttons { grid-template-columns: 1fr; }
+}
+
 .quiz-header {
   background: white;
   padding: 16px 20px;

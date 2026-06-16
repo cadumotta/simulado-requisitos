@@ -1,8 +1,12 @@
 // Simulador de prova - lógica
-const TOTAL_QUESTIONS = 40;
+const UNITS = {
+  U2: { name: "Unidade 2", subtitle: "Capítulos 6, 7, 8 e 9", total: 40, bank: QUESTIONS_U2 },
+  U3: { name: "Unidade 3", subtitle: "Capítulos 10 e 11",     total: 30, bank: QUESTIONS_U3 }
+};
 
-let currentQuiz = [];      // array de questões da rodada atual
-let userAnswers = [];      // respostas do usuário, alinhadas com currentQuiz
+let currentUnit = null;
+let currentQuiz = [];
+let userAnswers = [];
 
 // Embaralha array (Fisher-Yates)
 function shuffle(arr) {
@@ -15,8 +19,8 @@ function shuffle(arr) {
 }
 
 // Seleciona N questões aleatórias do banco
-function pickRandomQuestions(n) {
-  const pool = shuffle(QUESTION_BANK);
+function pickRandomQuestions(n, bank) {
+  const pool = shuffle(bank);
   return pool.slice(0, Math.min(n, pool.length));
 }
 
@@ -48,8 +52,11 @@ function showScreen(id) {
   window.scrollTo(0, 0);
 }
 
-function startQuiz() {
-  currentQuiz = pickRandomQuestions(TOTAL_QUESTIONS).map(prepareQuestion);
+function startQuiz(unitKey) {
+  currentUnit = UNITS[unitKey];
+  document.getElementById('header-subtitle').textContent =
+    `${currentUnit.name} · ${currentUnit.subtitle}`;
+  currentQuiz = pickRandomQuestions(currentUnit.total, currentUnit.bank).map(prepareQuestion);
   userAnswers = currentQuiz.map(q => {
     if (q.type === "multi") return [];
     if (q.type === "match") return q.pairs.map(() => "");
@@ -271,7 +278,9 @@ function escapeHtml(str) {
 }
 
 // ----------- BIND -----------
-document.getElementById('start-btn').addEventListener('click', startQuiz);
+document.querySelectorAll('.unit-btn').forEach(btn => {
+  btn.addEventListener('click', () => startQuiz(btn.dataset.unit));
+});
 document.getElementById('finish-btn').addEventListener('click', () => {
   const unanswered = currentQuiz.filter((q, i) => {
     if (q.type === 'multi') return userAnswers[i].length === 0;
@@ -286,5 +295,6 @@ document.getElementById('finish-btn').addEventListener('click', () => {
   finishQuiz();
 });
 document.getElementById('restart-btn').addEventListener('click', () => {
+  document.getElementById('header-subtitle').textContent = 'Escolha a unidade';
   showScreen('start-screen');
 });

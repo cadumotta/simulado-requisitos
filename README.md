@@ -1,6 +1,13 @@
 # Simulado - Requisitos de Software
 
-Simulador de prova para a disciplina **Requisitos de Software** (UnB - Engenharia de Software), cobrindo principalmente os **capítulos 6, 7, 8 e 9** do livro do Prof. George Marsicano.
+Simulador de prova para a disciplina **Requisitos de Software** (UnB - Engenharia de Software), baseado no livro do Prof. George Marsicano.
+
+🔗 **Online:** https://cadumotta.github.io/simulado-requisitos/
+
+## Unidades disponíveis
+
+- **Unidade 2** — Caps 6, 7, 8 e 9 · 40 questões sorteadas de um banco de ~67
+- **Unidade 3** — Caps 10 e 11 · 30 questões sorteadas de um banco de ~43
 
 ## Como usar
 
@@ -13,8 +20,8 @@ open index.html   # macOS
 
 ## Funcionamento
 
-- 40 questões selecionadas aleatoriamente de um banco com ~67 questões
-- Banco montado a partir de duas provas anteriores do Aprender3 (UnB)
+- Questões sorteadas aleatoriamente do banco da unidade escolhida
+- Bancos montados a partir das provas oficiais do Aprender3 (UnB), complementados com questões próprias baseadas no livro
 - Dois tipos: **múltipla escolha** (uma ou mais corretas) e **associação** (matching)
 - Pontuação proporcional, no estilo Moodle/Aprender3:
   - Múltipla: `max(0, (corretas_marcadas - incorretas_marcadas) / total_corretas)`

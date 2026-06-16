@@ -10,20 +10,30 @@
   <div class="container">
     <header>
       <h1>Simulado: Requisitos de Software</h1>
-      <p class="subtitle">Capítulos 6, 7, 8 e 9</p>
+      <p class="subtitle" id="header-subtitle">Escolha a unidade</p>
     </header>
 
     <!-- Tela inicial -->
     <section id="start-screen" class="screen active">
       <div class="card">
-        <h2>Como funciona</h2>
+        <h2>Escolha a unidade</h2>
+        <div class="unit-buttons">
+          <button class="unit-btn" data-unit="U2">
+            <strong>Unidade 2</strong>
+            <span>Caps 6, 7, 8 e 9 · 40 questões</span>
+          </button>
+          <button class="unit-btn" data-unit="U3">
+            <strong>Unidade 3</strong>
+            <span>Caps 10 e 11 · 30 questões</span>
+          </button>
+        </div>
+        <h2 style="margin-top: 24px;">Como funciona</h2>
         <ul>
-          <li>40 questões selecionadas aleatoriamente do banco</li>
-          <li>Questões de múltipla escolha (pode ter mais de uma correta) e de associação</li>
+          <li>Questões sorteadas aleatoriamente do banco</li>
+          <li>Múltipla escolha (uma ou mais corretas) e associação</li>
           <li>Correção com nota proporcional (igual ao Aprender3)</li>
           <li>Ao final, todas as questões aparecem corrigidas</li>
         </ul>
-        <button id="start-btn" class="primary-btn">Iniciar Simulado</button>
       </div>
     </section>
 

@@ -1,8 +1,11 @@
-// Banco de questões - extraído das duas provas anteriores (Aprender3 - UnB)
+// Banco de questões - extraído das provas anteriores (Aprender3 - UnB)
 // type "multi" = múltipla escolha (uma ou mais corretas)
 // type "match" = associação (ligar item à categoria correta)
 
-const QUESTION_BANK = [
+// ============================================
+// UNIDADE 2 - Caps 6, 7, 8, 9
+// ============================================
+const QUESTIONS_U2 = [
   {
     id: 1,
     type: "multi",
@@ -817,5 +820,534 @@ const QUESTION_BANK = [
       "A validação ocorre antes da verificação no ciclo de vida da engenharia de requisitos."
     ],
     correct: [0, 1]
+  }
+];
+
+// Apelido p/ compatibilidade
+const QUESTION_BANK = QUESTIONS_U2;
+
+// ============================================
+// UNIDADE 3 - Caps 10 (Representação) e 11
+// Questões da prova U3 (excluindo PBB e BDD) + questões próprias do livro
+// ============================================
+const QUESTIONS_U3 = [
+  {
+    id: 101,
+    type: "multi",
+    text: "Como o User Story Mapping (USM) se relaciona com as atividades da Engenharia de Requisitos?",
+    options: [
+      "A construção do USM está diretamente alinhada à Análise e Consenso, pois permite visualizar e negociar histórias de usuário.",
+      "A segmentação de histórias no USM apoia a Organização e Atualização contínua dos requisitos no backlog.",
+      "O USM auxilia na organização dos requisitos em uma estrutura sequencial que facilita a priorização e entrega incremental.",
+      "O USM substitui completamente outras técnicas de elicitação, pois captura todas as informações necessárias sobre requisitos."
+    ],
+    correct: [0, 1, 2]
+  },
+  {
+    id: 102,
+    type: "multi",
+    text: "Quais são erros comuns ao modelar casos de uso?",
+    options: [
+      "Incluir regras de negócio e lógica interna dentro do diagrama de casos de uso.",
+      "Definir casos de uso de forma clara, separando fluxos básicos e alternativos.",
+      "Criar casos de uso excessivamente detalhados, dificultando a leitura e compreensão.",
+      "Relacionar atores apenas a um único caso de uso."
+    ],
+    correct: [0, 2, 3]
+  },
+  {
+    id: 103,
+    type: "multi",
+    text: "Sobre diagrama de casos de uso, marque as respostas corretas:",
+    options: [
+      "Tem por objetivo apresentar uma visão externa das funções e serviços que o sistema deverá oferecer aos usuários, sem se preocupar em como tais funções serão implementadas.",
+      "Não deve ser apresentado durante reuniões iniciais com os clientes, pois serve apenas para a equipe de desenvolvimento.",
+      "Serve de base para a modelagem de outros diagramas.",
+      "Tem por objetivo apresentar uma visão interna das funções e serviços que o sistema deverá oferecer aos usuários, preocupando-se em como tais funções serão implementadas."
+    ],
+    correct: [0, 2]
+  },
+  {
+    id: 104,
+    type: "multi",
+    text: "Quais são os benefícios do Mapa de Histórias no desenvolvimento ágil?",
+    options: [
+      "Exclui automaticamente histórias que não fazem parte do escopo inicial do projeto.",
+      "Facilita a priorização e desenvolvimento de incrementos de software.",
+      "Ajuda a identificar dependências entre histórias e ajustar a ordem de desenvolvimento.",
+      "Fornece uma visão clara de onde cada história de usuário se encaixa no sistema."
+    ],
+    correct: [1, 2, 3]
+  },
+  {
+    id: 105,
+    type: "multi",
+    text: "Qual das opções melhor descreve a relação entre UML e SysML?",
+    options: [
+      "Nenhuma das duas linguagens é adequada para representar requisitos.",
+      "UML é uma linguagem de modelagem unificada, enquanto SysML é focada em sistemas complexos.",
+      "SysML é uma extensão da UML voltada para engenharia de sistemas.",
+      "UML e SysML são idênticas e podem ser usadas sem distinção."
+    ],
+    correct: [1, 2]
+  },
+  {
+    id: 106,
+    type: "multi",
+    text: "Quais das seguintes opções são características do User Story Mapping (USM)?",
+    options: [
+      "Prioriza histórias apenas com base no tempo de desenvolvimento estimado.",
+      "Organiza histórias de usuário em um fluxo narrativo da esquerda para a direita.",
+      "Facilita a colaboração e comunicação entre equipe e stakeholders.",
+      "Ajuda a visualizar o backlog do produto como uma jornada completa."
+    ],
+    correct: [1, 2, 3]
+  },
+  {
+    id: 107,
+    type: "multi",
+    text: "Por que o refinamento contínuo do backlog é essencial no desenvolvimento ágil?",
+    options: [
+      "Garante que as histórias estejam bem definidas antes do desenvolvimento.",
+      "Permite ajustes conforme novas informações e mudanças no projeto.",
+      "Reduz a necessidade de revisões constantes ao longo do projeto.",
+      "Facilita a comunicação e alinhamento entre equipe e stakeholders."
+    ],
+    correct: [0, 1, 3]
+  },
+  {
+    id: 108,
+    type: "multi",
+    text: "No diagrama de casos de uso, quais das seguintes afirmativas são corretas?",
+    options: [
+      "Os atores são representados por retângulos.",
+      "O diagrama de casos de uso representa a interface do usuário.",
+      "Os casos de uso são representados por elipses.",
+      "Linhas conectam atores aos casos de uso que eles interagem."
+    ],
+    correct: [2, 3]
+  },
+  {
+    id: 109,
+    type: "multi",
+    text: "Como deve ser nomeado um caso de uso?",
+    options: [
+      "Usando frases longas e detalhadas que expliquem completamente sua funcionalidade.",
+      "No formato 'Verbo no infinitivo + Objeto' (exemplo: 'Realizar Pagamento').",
+      "De forma técnica, refletindo diretamente a implementação do sistema.",
+      "Apenas com uma palavra para facilitar a leitura (exemplo: 'Pagamento')."
+    ],
+    correct: [1]
+  },
+  {
+    id: 110,
+    type: "multi",
+    text: "Como o USM pode ser utilizado na validação de requisitos, em comparação às atividades de Engenharia de Requisitos?",
+    options: [
+      "O USM permite que os requisitos sejam testados de forma incremental, validando funcionalidades prioritárias antes das demais.",
+      "A validação no USM ocorre ao garantir que as histórias estejam alinhadas à jornada do usuário e ao objetivo do produto.",
+      "O USM elimina a necessidade de feedback contínuo dos stakeholders, pois todas as histórias são definidas no início do projeto.",
+      "A estrutura colaborativa do USM permite ajustes contínuos com base no feedback dos usuários, melhorando a validação dos requisitos."
+    ],
+    correct: [0, 1, 3]
+  },
+  {
+    id: 111,
+    type: "multi",
+    text: "Sobre a especificação de casos de uso, marque as respostas corretas:",
+    options: [
+      "As exceções do fluxo básico devem ser tratadas no próprio fluxo.",
+      "O fluxo básico ou caminho feliz, normalmente não possui condições ou ramificações.",
+      "Os passos de um fluxo de eventos deve conter apenas as ações do ator.",
+      "Uma breve descrição de caso de uso não deve possuir referências ao glossário e a novos conceitos (se houver).",
+      "Em uma especificação de caso de uso (real), uma estrutura adequada para o artefato seria: Breve Descrição, Fluxo de Caso de Uso (Fluxo Básico e Fluxos Alternativos), Pré-condições, Pós-condições, Pontos de Extensão e Protótipo Visual."
+    ],
+    correct: [1, 4]
+  },
+  {
+    id: 112,
+    type: "multi",
+    text: "De que maneira o USM ajuda na representação de requisitos, considerando atividades da Engenharia de Requisitos?",
+    options: [
+      "O USM permite estruturar requisitos por meio de temas, épicos e histórias, facilitando o refinamento do backlog.",
+      "A estrutura do USM dispensa a necessidade de outros modelos de representação, como diagramas de casos de uso e prototipagem.",
+      "O USM organiza as histórias de usuário de forma visual e narrativa, facilitando a compreensão dos fluxos do sistema.",
+      "A visualização sequencial do USM ajuda na identificação de lacunas e inconsistências nos requisitos."
+    ],
+    correct: [0, 2, 3]
+  },
+  {
+    id: 113,
+    type: "multi",
+    text: "Sobre o diagrama de casos de uso, marque as assertivas corretas:",
+    options: [
+      "É uma representação incompleta do mundo real.",
+      "É considerado o mais detalhado e rigoroso diagrama da UML.",
+      "É considerado o mais abstrato e mais flexível diagrama da UML.",
+      "Apresenta um conjunto de atores, casos de uso e seus relacionamentos.",
+      "É utilizado, principalmente, nas fases de elicitação e análise de requisitos."
+    ],
+    correct: [0, 2, 3, 4]
+  },
+  {
+    id: 114,
+    type: "multi",
+    text: "Quais são os principais tipos de relacionamentos entre casos de uso?",
+    options: [
+      "Relacionamento 'Extend' para modelar funcionalidades opcionais.",
+      "Relacionamento 'Include' para reutilização de comportamento comum.",
+      "Todos os relacionamentos entre casos de uso são bidirecionais.",
+      "Generalização para agrupar casos de uso semelhantes sob um caso de uso mais genérico."
+    ],
+    correct: [0, 1, 3]
+  },
+  {
+    id: 115,
+    type: "multi",
+    text: "Sobre a relação entre atores e casos de uso, assinale as afirmativas corretas:",
+    options: [
+      "Todos os atores são humanos que interagem com o sistema.",
+      "Um caso de uso pode ter múltiplos atores associados a ele.",
+      "Um ator pode representar um sistema externo que interage com o sistema modelado.",
+      "Um ator representa um papel externo ao sistema, como um usuário ou outro sistema."
+    ],
+    correct: [1, 2, 3]
+  },
+  {
+    id: 116,
+    type: "multi",
+    text: "Sobre os diferentes tipos de relacionamento entre casos de uso, marque a(s) alternativa(s) correta(s):",
+    options: [
+      "O relacionamento de generalização entre casos de uso é representado por uma linha contínua com uma seta fechada, indicando que um caso de uso filho herda as características de um caso de uso pai.",
+      "O relacionamento entre dois casos de uso sempre deve ser representado por linhas contínuas, independentemente do tipo de relação.",
+      "O relacionamento 'include' representa um comportamento obrigatório e é representado por uma linha tracejada com seta aberta apontando para o caso de uso incluído.",
+      "O relacionamento 'extend' representa um comportamento opcional, sendo representado por uma linha tracejada com seta aberta apontando para o caso de uso base."
+    ],
+    correct: [0, 2, 3]
+  },
+  {
+    id: 117,
+    type: "multi",
+    text: "Quais são algumas técnicas comuns para representar requisitos?",
+    options: [
+      "Documentação exclusivamente textual.",
+      "Prototipagem e Storyboards.",
+      "Modelagem de domínio.",
+      "Diagramas UML e SysML."
+    ],
+    correct: [1, 2, 3]
+  },
+  {
+    id: 118,
+    type: "multi",
+    text: "Como a priorização eficaz do backlog impacta o sucesso do produto?",
+    options: [
+      "Evita mudanças no escopo do projeto, garantindo que todas as funcionalidades sejam entregues conforme planejado.",
+      "Torna desnecessária a revisão contínua do backlog, pois a prioridade é fixa.",
+      "Garante a entrega de funcionalidades com maior valor para os usuários e negócio.",
+      "Ajuda a manter o foco no que realmente é necessário, reduzindo desperdício."
+    ],
+    correct: [2, 3]
+  },
+  {
+    id: 119,
+    type: "multi",
+    text: "Quais das opções a seguir representam tipos de atores em um diagrama de casos de uso?",
+    options: [
+      "Classes do sistema.",
+      "Usuários humanos.",
+      "Dispositivos de hardware.",
+      "Sistemas externos."
+    ],
+    correct: [1, 2, 3]
+  },
+  {
+    id: 120,
+    type: "multi",
+    text: "Como o Mapa de Histórias se alinha ao Manifesto Ágil?",
+    options: [
+      "Facilita a colaboração entre cliente e equipe, ao invés de depender apenas de contratos rígidos.",
+      "Ajuda a equipe a responder rapidamente a mudanças ao invés de seguir um plano fixo.",
+      "Mantém o foco na documentação extensa para garantir a rastreabilidade dos requisitos.",
+      "Elimina a necessidade de planejamento contínuo, pois o backlog já está definido."
+    ],
+    correct: [0, 1]
+  },
+  {
+    id: 121,
+    type: "multi",
+    text: "Quais são diferenças entre Casos de Uso e User Stories?",
+    options: [
+      "User Stories exigem sempre uma descrição detalhada dos fluxos de interação.",
+      "Casos de Uso e User Stories são equivalentes e podem ser usados de maneira intercambiável.",
+      "User Stories enfatizam valor para o usuário, enquanto Casos de Uso modelam fluxos completos de interação.",
+      "Casos de Uso são mais detalhados, enquanto User Stories são mais concisas e ágeis."
+    ],
+    correct: [2, 3]
+  },
+  {
+    id: 122,
+    type: "multi",
+    text: "Quais são elementos fundamentais para a especificação de um caso de uso?",
+    options: [
+      "Fluxo principal e fluxos alternativos.",
+      "Definição de pré-condições e pós-condições.",
+      "Nome e breve descrição.",
+      "Código-fonte da implementação correspondente."
+    ],
+    correct: [0, 1, 2]
+  },
+  {
+    id: 123,
+    type: "multi",
+    text: "Como as personas contribuem para a escrita de histórias de usuário eficazes?",
+    options: [
+      "Facilitam a priorização de funcionalidades com base nas necessidades dos usuários.",
+      "Contribuem para a criação de histórias mais realistas e alinhadas com a experiência do usuário.",
+      "Permitem definir melhor os objetivos e motivações dos usuários.",
+      "Eliminam a necessidade de discussões com stakeholders durante a definição do backlog."
+    ],
+    correct: [0, 1, 2]
+  },
+  {
+    id: 124,
+    type: "multi",
+    text: "Quais elementos compõem um Diagrama de Casos de Uso?",
+    options: [
+      "Casos de uso.",
+      "Regras de negócio detalhadas.",
+      "Atores.",
+      "Relacionamentos entre atores e casos de uso."
+    ],
+    correct: [0, 2, 3]
+  },
+  {
+    id: 125,
+    type: "multi",
+    text: "Como o USM auxilia na organização e atualização dos requisitos dentro da Engenharia de Requisitos?",
+    options: [
+      "A estrutura sequencial do USM elimina a necessidade de refinamento do backlog, pois os requisitos são definidos uma única vez.",
+      "O USM facilita a visualização das histórias de usuário em relação ao fluxo de uso do sistema, melhorando a compreensão dos requisitos.",
+      "O USM ajuda a estruturar incrementos de entrega, conectando requisitos às versões do produto e ao roadmap.",
+      "O USM permite que as histórias de usuário sejam priorizadas com base na jornada do usuário e no valor para o negócio."
+    ],
+    correct: [1, 2, 3]
+  },
+  {
+    id: 126,
+    type: "multi",
+    text: "Sobre a representação de atores em um diagrama de casos de uso:",
+    options: [
+      "Um ator abstrato pode representar a parte comum de múltiplos atores concretos.",
+      "Um ator pode interagir com múltiplos casos de uso.",
+      "Atores podem ser humanos, dispositivos ou sistemas externos.",
+      "Cada ator pode ter apenas um único caso de uso associado."
+    ],
+    correct: [0, 1, 2]
+  },
+
+  // ===== Questões próprias - Capítulo 10 (Representação) =====
+  {
+    id: 127,
+    type: "multi",
+    text: "Sobre o propósito de representar requisitos (Capítulo 10), marque as assertivas corretas:",
+    options: [
+      "A representação reduz a distância entre o que se entende e o que se comunica.",
+      "Elimina completamente a necessidade de validação com stakeholders.",
+      "Ao tentar estruturar graficamente um comportamento, lacunas conceituais tornam-se visíveis.",
+      "Permite analisar, discutir e validar requisitos de modo coletivo."
+    ],
+    correct: [0, 2, 3]
+  },
+  {
+    id: 128,
+    type: "multi",
+    text: "Segundo o livro, em quais tipos as representações de requisitos podem ser classificadas?",
+    options: [
+      "Informais",
+      "Semiformais",
+      "Subjetivas",
+      "Formais"
+    ],
+    correct: [0, 1, 3]
+  },
+  {
+    id: 129,
+    type: "multi",
+    text: "Sobre as representações sistêmicas (contextuais), marque as assertivas corretas:",
+    options: [
+      "Rich Pictures combinam ícones, metáforas e anotações curtas para retratar o sistema e seu entorno.",
+      "O Diagrama de Contexto representa o sistema como uma entidade central ('caixa preta') cercada por atores e sistemas externos.",
+      "O Mapa de Stakeholders categoriza atores conforme sua influência e interesse.",
+      "O Modelo de Fronteira é útil apenas para sistemas de pequeno porte e ambientes simples."
+    ],
+    correct: [0, 1, 2]
+  },
+  {
+    id: 130,
+    type: "multi",
+    text: "Sobre o uso de sketches na Engenharia de Requisitos:",
+    options: [
+      "São esboços visuais simples para iterar e descartar facilmente alternativas.",
+      "Devem ser sempre de alta fidelidade para impressionar os stakeholders.",
+      "Quanto mais rústico o desenho, mais seguro o participante se sente para sugerir mudanças.",
+      "Servem para tornar o produto real o suficiente para provocar reação dos stakeholders."
+    ],
+    correct: [0, 2, 3]
+  },
+  {
+    id: 131,
+    type: "multi",
+    text: "Sobre storyboards na Engenharia de Requisitos:",
+    options: [
+      "São uma narrativa visual estruturada composta por uma sequência de quadros.",
+      "Cada quadro representa um momento da jornada (antes, durante e depois do uso).",
+      "Devem conter o máximo de quadros possível para serem exaustivos.",
+      "Combinam elementos visuais com narrativa textual, criando empatia."
+    ],
+    correct: [0, 1, 3]
+  },
+  {
+    id: 132,
+    type: "multi",
+    text: "Sobre Mockups e Protótipos de baixa fidelidade:",
+    options: [
+      "Mockups são representações visuais estáticas que mostram a aparência e o layout.",
+      "Protótipos de baixa fidelidade permitem explorar fluxos de interação.",
+      "Mockups são sempre superiores a protótipos para validar comportamento dinâmico.",
+      "Protótipos de baixa fidelidade são considerados throwaway prototypes - artefatos descartáveis."
+    ],
+    correct: [0, 1, 3]
+  },
+  {
+    id: 133,
+    type: "multi",
+    text: "Sobre os mapas usados como representações cognitivas (conceituais/colaborativas):",
+    options: [
+      "Mapas de Afinidades consolidam resultados de oficinas agrupando ideias por similaridade temática.",
+      "Mapas Mentais são representações radiais em torno de um conceito central.",
+      "Mapas Conceituais usam ligações rotuladas para representar proposições.",
+      "Esses mapas substituem completamente as representações semiformais e formais."
+    ],
+    correct: [0, 1, 2]
+  },
+  {
+    id: 134,
+    type: "multi",
+    text: "Sobre as notações comuns em representações semiformais:",
+    options: [
+      "UML é amplamente usada para representar comportamento e estrutura do sistema.",
+      "BPMN é específica para modelagem de processos de negócio.",
+      "SysML é uma extensão da UML voltada para sistemas complexos e multidisciplinares.",
+      "DFD não pode ser usada na Engenharia de Requisitos."
+    ],
+    correct: [0, 1, 2]
+  },
+  {
+    id: 135,
+    type: "multi",
+    text: "Sobre o uso de BPMN na Engenharia de Requisitos:",
+    options: [
+      "É eficaz para representar interações entre áreas, papéis e sistemas.",
+      "Sua aplicação é valiosa para entender o contexto organizacional e dependências entre atividades.",
+      "Deve sempre representar componentes técnicos detalhados como classes e algoritmos.",
+      "Conecta requisitos de negócio e requisitos de sistema de forma coerente."
+    ],
+    correct: [0, 1, 3]
+  },
+  {
+    id: 136,
+    type: "multi",
+    text: "Sobre os Diagramas de Atividades (UML) usados na ER:",
+    options: [
+      "Expressam o fluxo de ações e decisões que ocorrem em um processo ou requisito funcional.",
+      "Permitem visualizar regras de negócio, exceções e dependências.",
+      "São usados exclusivamente para representar a estrutura interna de classes do sistema.",
+      "Suas swimlanes ajudam a distinguir papéis e responsabilidades."
+    ],
+    correct: [0, 1, 3]
+  },
+  {
+    id: 137,
+    type: "multi",
+    text: "Sobre quando utilizar representações formais:",
+    options: [
+      "A aplicação deve ser seletiva, orientada a risco e à criticidade do requisito.",
+      "Devem ser aplicadas em todos os requisitos do sistema, independentemente do risco.",
+      "São adequadas em requisitos com complexidade lógica significativa ou propensão a interpretação divergente.",
+      "São especialmente úteis em sistemas críticos onde testes isolados são insuficientes."
+    ],
+    correct: [0, 2, 3]
+  },
+  {
+    id: 138,
+    type: "multi",
+    text: "Sobre as famílias de técnicas formais de representação:",
+    options: [
+      "Lógicas e restrições formais (invariantes e contratos).",
+      "Métodos formais baseados em modelos (Z, VDM, B).",
+      "Modelos de comportamento, concorrência e tempo (máquinas de estados, lógica temporal).",
+      "Apenas notações gráficas como UML e BPMN."
+    ],
+    correct: [0, 1, 2]
+  },
+  {
+    id: 139,
+    type: "multi",
+    text: "Sobre invariantes e contratos (Design by Contract) em representações formais:",
+    options: [
+      "Um invariante é uma regra que deve ser verdadeira sempre, em qualquer estado válido do sistema.",
+      "Contratos descrevem uma operação por meio de pré-condição e pós-condição.",
+      "Contratos prescrevem como implementar a operação internamente.",
+      "Invariantes protegem a consistência global; contratos protegem a correção local das operações."
+    ],
+    correct: [0, 1, 3]
+  },
+  {
+    id: 140,
+    type: "multi",
+    text: "Sobre os riscos de uso inadequado de representações formais:",
+    options: [
+      "Overformalização: formalizar áreas de baixo risco, gerando custo sem ganho proporcional.",
+      "Isolamento técnico: criar artefato paralelo desconectado da base de requisitos.",
+      "Garantia absoluta de eliminar todos os problemas de comunicação do projeto.",
+      "Ruptura com stakeholders quando o rigor substitui a comunicação."
+    ],
+    correct: [0, 1, 3]
+  },
+  {
+    id: 141,
+    type: "multi",
+    text: "Sobre as fronteiras entre ER, Design e Arquitetura segundo o SWEBOK v4.0:",
+    options: [
+      "Software Requirements foca em definir o que o sistema deve fazer, sob quais restrições e com que qualidade.",
+      "Software Design detalha como cada parte do sistema atenderá aos requisitos definidos.",
+      "Software Architecture estabelece decisões estruturais de alto nível e relações entre componentes.",
+      "Os três domínios usam exatamente as mesmas representações, sem distinção de propósito."
+    ],
+    correct: [0, 1, 2]
+  },
+  {
+    id: 142,
+    type: "match",
+    text: "Associe cada foco de representação ao seu propósito principal:",
+    pairs: [
+      { left: "Contextual", correctRight: "Define o escopo do sistema e suas interações com o ambiente" },
+      { left: "Comportamental", correctRight: "Descreve ações, eventos e respostas observáveis do sistema" },
+      { left: "Informacional", correctRight: "Representa conceitos, entidades e relações do domínio" },
+      { left: "Experiencial", correctRight: "Ilustra a jornada do usuário e interações percebidas" },
+      { left: "Formal", correctRight: "Expressa requisitos de forma matemática ou lógica" }
+    ]
+  },
+  {
+    id: 143,
+    type: "match",
+    text: "Associe cada notação semiformal ao seu uso predominante:",
+    pairs: [
+      { left: "UML", correctRight: "Comportamento e estrutura do sistema" },
+      { left: "BPMN", correctRight: "Modelagem de processos de negócio" },
+      { left: "SysML", correctRight: "Sistemas complexos e multidisciplinares" },
+      { left: "DFD", correctRight: "Trocas e transformações de dados" }
+    ]
   }
 ];
